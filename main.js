@@ -1,0 +1,3 @@
+document.documentElement.classList.add('js');addEventListener('DOMContentLoaded',()=>{const h=document.querySelector('header'),s=()=>h.classList.toggle('solid',scrollY>30||document.body.dataset.inner==='1');addEventListener('scroll',s,{passive:true});s();
+const o='IntersectionObserver'in window&&new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}}));document.querySelectorAll('.fx').forEach(e=>o?o.observe(e):e.classList.add('in'));
+document.querySelectorAll('.qa button').forEach(b=>b.onclick=()=>b.setAttribute('aria-expanded',b.closest('.qa').classList.toggle('open')))})
